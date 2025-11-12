@@ -53,7 +53,7 @@ export const cardHover = {
 
 // Splash screen animations
 export const splashTextAnimation = {
-  initial: {scale: 0, rotate: -180},
+  initial: {scale: 0, rotate: -23},
   animate: {scale: 1, rotate: 0},
   transition: {
     type: "spring",
